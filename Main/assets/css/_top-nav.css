@@ -1,0 +1,87 @@
+.bg-top-nav{
+    background-color: #1c2938;
+}
+.custom-top-nav, .bg-top-nav p{
+    font-size: 14px;
+}
+.custom-top-nav a{
+    padding: 10px;
+}
+.custom-top-nav .border-left{
+    border-color: #716b6b!important;
+}
+.custom-btn-font-size{
+    font-size: 14px;
+}
+.shop-card{
+    background-color: transparent;
+}
+.shop-card span{
+    font-size: 16px;
+}
+.shop-card i{
+    vertical-align: -2px;
+}
+.custom-dropdown-toggle::after{
+    vertical-align: 2px;
+}
+.basket{
+    width: 300px!important;
+}
+.basket a{
+    font-size: 14px;
+}
+.basket a img{
+    width: 64px;
+    height: 64px;
+}
+.padinge .dropdown-item{
+    padding: 3px 3px;
+}
+.parazit{
+    transform: translate3d(0px, 38px, 0px)!important;
+}
+.custom-navbar-nav{
+    font-size: 15px;
+}
+.custom-navbar-nav .nav-item{
+    position: unset;
+}
+.custom-navbar-nav .nav-item .dropdown-menu{
+    color: #fff;
+    border-radius: 0;
+    top: 67px;
+}
+.dropdown-img img{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+.dropdown-img ul.nav li a{
+    color: #000!important;
+    font-size: 16px;
+    transition: 0.5s ease;
+}
+.dropdown-img ul.nav li a i{
+    vertical-align: -2px;
+}
+.dropdown-img ul.nav li a:hover{
+    margin-right: 7px;
+    color: #3454e0!important;
+}
+.custom-navbar-toggler{
+    color: #fff;
+    border: none;
+}
+.custom-navbar-toggler:hover{
+    outline: unset;
+}
+.input-top-nav-search::-webkit-input-placeholder{
+    font-size: 15px;
+}
+ul.nav li a span.top-nav-sis{
+    font-size: 14px;
+}
+ul.nav li a i.iqst{
+    font-size: 14px;
+}

@@ -1,0 +1,53 @@
+.custom-bread{
+    margin: 0;
+    background-color: transparent;
+    font-size: 16px;
+}
+.breadcrumb-item + .breadcrumb-item::before {
+    content: ""!important;
+}
+.prod-rated{
+    color: gold;
+    font-size: 18px;
+}
+.prod-rated span{
+    color: #0e0e0e;
+    font-size: 16px;
+}
+.prod-price{
+    font-size: 17px;
+}
+.prod-price span{
+    color: rgb(25, 22, 22);
+}
+.prod-title{
+    font-size: 25px;
+}
+p.describe{
+    font-size: 16px;
+    line-height: 36px;
+}
+.prod-title .fa-heart{
+    color: rgb(253, 27, 27);
+}
+.prod-title .fa-share-alt, .prod-title .fa-bell{
+    color: #2a2929;
+}
+.prod-custom li{
+    font-size: 14px;
+    color: #4e4d4d;
+    transition: .5s ease;
+}
+.prod-custom li:hover{
+    color: #937d7d;
+}
+.prod-benfit{
+    font-size: 17px;
+}
+.brand-dog{
+    font-size: 16px;
+}
+.prod-custom li i{
+    font-size: 10px;
+    color: rgb(96, 146, 162);
+}

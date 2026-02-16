@@ -1,0 +1,54 @@
+.news-letter .row{
+    margin-top: -65px;
+    box-shadow: 0 0 1px 1px rgba(0, 0, 0, 0.075) !important;
+}
+.news-letter-s1 h6{
+    font-size: 18px;
+}
+.news-letter-s1 p{
+    font-size: 14px;
+}
+.news-letter-s2 p{
+    font-size: 16px;
+    line-height: 33px;
+}
+.input-news-letter::-webkit-input-placeholder{
+    font-size: 15px;
+}
+.input-news-letter{
+    border-radius: 0!important;
+}
+.news-letter-s3 button{
+    font-size: 14px;
+}
+.main-footer h5{
+    font-size: 16px;
+    border-bottom: 3px solid #937d7d;
+    padding-bottom: 10px;
+    display: inline-flex;
+}
+.footer-custom li a{
+    font-size: 14px;
+    color: #4e4d4d;
+    transition: .5s ease;
+}
+.footer-custom li a:hover{
+    color: #937d7d;
+}
+.sup-ruls{
+    font-size: 35px;
+    color: #3f2bef;
+}
+.tel-sup p{
+    font-size: 14px;
+}
+.social-icon p{
+    font-size: 15px;
+}
+.social-icon ul li a{
+    color: #777272;
+    transition: .5s ease;
+}
+.social-icon ul li a:hover{
+    color: blue;
+}

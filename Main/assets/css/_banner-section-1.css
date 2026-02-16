@@ -1,0 +1,9 @@
+.banner-section-1 .ban-img-hov{
+    overflow: hidden;
+}
+.banner-section-1 .ban-img-hov img{
+    transition: 2s ease;
+}
+.banner-section-1 .ban-img-hov:hover img{
+    transform: scale(1.1);
+}
