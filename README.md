@@ -41,6 +41,18 @@ This project demonstrates the ability to build a structured, scalable, and user-
 
 ## 📂 Project Structure
 
+```
+SHLA-Store/
+│
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+└── README.md
+```
+
 
 ---
 
